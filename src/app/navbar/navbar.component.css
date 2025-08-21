@@ -1,4 +1,4 @@
-.navbar{
+.barnav{
   height: 100px;
   width: 100%;
   background-image: url("/nav.png") ;
@@ -7,9 +7,6 @@
   position: fixed;
   top: 0;
   z-index: 1111;
-}
-.container-nav{
-  width: 1200px;
 }
 .nav-title{
   font-family: "Notable", sans-serif;
@@ -37,7 +34,19 @@ a {
   background-position: 0 100%;
   transition: background-size 0.25s ease-in;
 }
+.zoom{
+transition: transform 0.5s ease-in-out;
+}
+.zoom:hover{
+  transform: scale(1.2);
+}
 
 a:hover {
   background-size: 100% 100%;
+}
+
+@media (max-width: 576px) {
+  .barnav{
+    height: auto;
+  }
 }
