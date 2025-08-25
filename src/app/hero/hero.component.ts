@@ -8,5 +8,10 @@ import { Component } from '@angular/core';
   styleUrl: './hero.component.css'
 })
 export class HeroComponent {
-
+  ngAfterViweInit(){
+    const video: HTMLVideoElement | null = document.querySelector('.hero-video')
+    if (video) {
+      video.muted = true;
+    }
+  }
 }

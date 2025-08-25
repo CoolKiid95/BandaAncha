@@ -32,8 +32,8 @@ p{
     width: auto;
   }
   .logo{
-    width: 450px;
-    height: 190px;
+    width: 90%;
+    height: auto;
     position: absolute;
     opacity: 50%;
   }
